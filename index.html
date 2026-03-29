@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coach Gaurav</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#000;
+color:#fff;
+}
+
+h1,h2,h3{
+font-family:'Anton',sans-serif;
+letter-spacing:1px;
+}
+
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:rgba(0,0,0,0.8);
+z-index:1000;
+}
+
+nav h2{color:#ff2e2e;}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1558611848-73f7eb4001ab') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+margin-bottom:25px;
+opacity:0.85;
+}
+
+.btn{
+background:#ff2e2e;
+padding:14px 30px;
+border:none;
+color:#fff;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#fff;
+color:#000;
+}
+
+/* SECTION */
+section{
+padding:80px 50px;
+text-align:center;
+}
+
+.section-title{
+font-size:36px;
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* TRANSFORM */
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* CTA */
+.cta{
+background:#111;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+/* CONTACT */
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+background:#111;
+border:none;
+color:#fff;
+}
+
+footer{
+padding:20px;
+text-align:center;
+opacity:0.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero h1{font-size:32px;}
+nav{padding:20px;}
+}
+.demo-banner{
+width:100%;
+background:#ff2e2e;
+color:#fff;
+text-align:center;
+padding:10px;
+font-size:14px;
+position:fixed;
+top:0;
+z-index:2000;
+font-weight:500;
+}
+</style>
+</head>
+
+<body>
+
+    <div class="demo-banner">This is a demo website for preview purposes</div>
+<!-- NAV -->
+<nav>
+<h2>Coach Gaurav</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#programs">Programs</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-content">
+<h1>Transform Your Body. Upgrade Your Life.</h1>
+<p>Online coaching designed to help you build strength, confidence, and discipline.</p>
+<a href="https://wa.me/919999999999" target="_blank">
+<button class="btn">Start Your Transformation</button>
+</a>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p>I transformed my own life through discipline and fitness. Now I help others build strength, confidence, and unstoppable mindset through proven systems.</p>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+<h2 class="section-title">Programs</h2>
+<div class="grid">
+<div class="card"><h3>Fat Loss</h3><p>Lose weight effectively with structured plans.</p></div>
+<div class="card"><h3>Muscle Gain</h3><p>Build strength and lean muscle.</p></div>
+<div class="card"><h3>Personal Coaching</h3><p>1-on-1 premium guidance.</p></div>
+<div class="card"><h3>Online Transformation</h3><p>Complete body transformation system.</p></div>
+</div>
+</section>
+
+<!-- TRANSFORMATION -->
+<section>
+<h2 class="section-title">Real Results. Real People.</h2>
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61">
+<img src="https://i.postimg.cc/5ydrRbHZ/IMG-20260329-WA0000.jpg">
+<img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1">
+</div>
+</section>
+
+<!-- WHY -->
+<section>
+<h2 class="section-title">Why Choose Me</h2>
+<div class="grid">
+<div class="card">Proven Results</div>
+<div class="card">Personalized Plans</div>
+<div class="card">Constant Support</div>
+<div class="card">Accountability System</div>
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+<h2 class="section-title">Client Stories</h2>
+<div class="grid">
+<div class="card">“Lost 12kg and gained confidence!”</div>
+<div class="card">“Best coach ever. Real results.”</div>
+<div class="card">“Changed my mindset and body.”</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Your Transformation Starts Today</h2>
+<a href="https://wa.me/919999999999">
+<button class="btn">Book Free Consultation</button>
+</a>
+</section>
+
+<!-- SOCIAL -->
+<section>
+<h2 class="section-title">Join 1000+ People Transforming</h2>
+<p>Follow on Instagram for daily motivation & tips</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<a href="https://wa.me/919999999999">
+<button class="btn">Chat on WhatsApp</button>
+</a>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Message"></textarea>
+<button class="btn">Send Message</button>
+</form>
+</section>
+
+<footer>
+© 2026 Coach Gaurav
+</footer>
+
+</body>
+</html>
